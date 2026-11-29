@@ -70,7 +70,7 @@ Usuario 1 ───< Orden 1 ───< DetalleOrden >─── 1 Producto
 1. **Clonar el repositorio**
 
    ```bash
-   git clone https://github.com/<tu-usuario>/ecommerce-api.git
+   git clone https://github.com/abelflores0207/ecommerce-api.git
    cd ecommerce-api
    ```
 
